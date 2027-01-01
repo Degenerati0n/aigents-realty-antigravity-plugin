@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AiGents Realty">
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="#C67139" />
+  <rect x="34" y="34" width="188" height="188" rx="36" fill="none" stroke="#F6A06B" stroke-width="3" stroke-opacity="0.65" />
+  <path d="M128 58 L142 184 L114 184 Z" fill="#FFFFFF" />
+  <path d="M84 118 L104 102 L104 184 L84 184 Z" fill="#FFF4EC" fill-opacity="0.9" />
+  <path d="M152 102 L172 118 L172 184 L152 184 Z" fill="#FFF4EC" fill-opacity="0.9" />
+  <rect x="68" y="182" width="120" height="12" rx="6" fill="#FFFFFF" />
+</svg>

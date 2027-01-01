@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "aigents-realty",
+  "displayName": "AiGents Realty",
+  "version": "1.0.0",
+  "description": "Research Dubai property using DLD registered sales and Ejari rents: inline price-check gauges, live market explorer, yield rankings, and comparisons.",
+  "author": {
+    "name": "AiGents Realty",
+    "email": "admin@aigents-dubai.com",
+    "url": "https://aigentsrealty.com"
+  },
+  "homepage": "https://aigentsrealty.com",
+  "repository": "https://github.com/Degenerati0n/aigents-realty-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "dubai",
+    "real-estate",
+    "property",
+    "dld",
+    "ejari",
+    "rental-yield",
+    "off-plan",
+    "uae"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Dubai Market Explorer and rank the top areas by Ejari gross rental yield",
+    "I was quoted AED 1.8M for a 750 sq ft 1-bedroom in Business Bay — how does it compare to recent DLD sales?",
+    "Find 2-bedroom off-plan apartments in JVC under AED 1.8M and compare the top 3 projects"
+  ]
+}
