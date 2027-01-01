@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "aigents-realty",
   "displayName": "AiGents Realty",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Research Dubai property using DLD registered sales and Ejari rents: inline price-check gauges, live market explorer, yield rankings, and comparisons.",
   "author": {
     "name": "AiGents Realty",
@@ -22,7 +22,7 @@
     "off-plan",
     "uae"
   ],
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Open the Dubai Market Explorer and rank the top areas by Ejari gross rental yield",
     "I was quoted AED 1.8M for a 750 sq ft 1-bedroom in Business Bay — how does it compare to recent DLD sales?",

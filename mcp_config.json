@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "mcp": {
-      "url": "https://aigentsrealty.com/mcp",
+      "serverUrl": "https://aigentsrealty.com/mcp",
       "headers": {
         "X-Agent-Client": "antigravity"
       }
